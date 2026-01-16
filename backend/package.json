@@ -3,10 +3,25 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "dev": "node --watch index.ts",
+    "start" : "node index.ts",
+    "build": "bun install && npm install"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@clerk/express": "1.7.60",
+    "@types/express": "^5.0.6",
+    "cors": "2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "5.2.1",
+    "mongodb": "^7.0.0",
+    "mongoose": "9.0.2",
+    "socket.io": "4.8.2"
   }
 }
